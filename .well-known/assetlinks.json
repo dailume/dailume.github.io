@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.dailume.app",
+        "sha256_cert_fingerprints": ["61:F4:C0:7D:50:8A:BE:FF:35:20:78:1A:D1:C8:92:20:FC:D1:59:25:13:B9:EC:7E:0A:72:B9:13:EF:BA:95:AE"]
+      }
+    }]
